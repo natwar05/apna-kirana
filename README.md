@@ -2,6 +2,8 @@
 
 **A neighbourhood grocery storefront for Bhopal, designed and built by [Natwar](https://github.com/natwar05).**
 
+**Live storefront:** [apna-kirana-three.vercel.app](https://apna-kirana-three.vercel.app)
+
 Apna Kirana is a responsive, single-page Indian grocery shopping experience. It brings familiar kirana shopping details—pack sizes, MRP, savings, delivery slots, and a clear bill—into a lightweight storefront that runs directly in a browser.
 
 > **Demo project:** checkout is simulated. It does not send orders to a shop, collect payment, or contact a delivery service.
